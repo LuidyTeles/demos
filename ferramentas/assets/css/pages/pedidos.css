@@ -1,0 +1,11 @@
+.pedido-cabecalho { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--cor-texto-2); font-size: 14px; }
+.voltar { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; text-decoration: none; }
+
+.composicao { display: grid; gap: 0; max-width: 460px; }
+.composicao div { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--cor-borda); }
+.composicao div:last-child { border-bottom: 0; font-weight: 600; padding-top: 12px; }
+.composicao dt { color: var(--cor-texto-2); }
+.composicao dd { margin: 0; }
+
+.duas-colunas { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: start; }
+@media (max-width: 900px) { .duas-colunas { grid-template-columns: 1fr; } }

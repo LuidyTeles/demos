@@ -1,0 +1,11 @@
+.botao {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid var(--cor-destaque);
+  border-radius: var(--raio);
+  background: var(--cor-destaque); color: #fff;
+  cursor: pointer;
+}
+.botao:hover { background: #185a4a; }
+.botao--secundario { background: transparent; color: var(--cor-texto); border-color: var(--cor-borda); }
+.botao--secundario:hover { background: var(--cor-fundo); }

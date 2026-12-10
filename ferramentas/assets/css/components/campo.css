@@ -1,0 +1,13 @@
+.campo { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--cor-texto-2); }
+.campo input, .campo select {
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  font-size: 15px; color: var(--cor-texto);
+}
+.campo input[aria-invalid="true"] { border-color: var(--cor-erro); }
+.erro { color: var(--cor-erro); font-size: 14px; }
+.filtros { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.campo select { max-width: 100%; }

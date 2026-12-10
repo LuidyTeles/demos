@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Ameixa (demo)</title>
+  <meta name="description" content="Demo de uma central de vendas e margem para e-commerce, com dados fictícios.">
+  <link rel="stylesheet" href="assets/css/base/tokens.css">
+  <link rel="stylesheet" href="assets/css/base/reset.css">
+  <link rel="stylesheet" href="assets/css/components/botao.css">
+  <link rel="stylesheet" href="assets/css/components/cartao.css">
+  <link rel="stylesheet" href="assets/css/components/tabela.css">
+  <link rel="stylesheet" href="assets/css/components/campo.css">
+  <link rel="stylesheet" href="assets/css/layout/shell.css">
+  <link rel="stylesheet" href="assets/css/pages/painel.css">
+  <link rel="stylesheet" href="assets/css/pages/pedidos.css">
+  <link rel="stylesheet" href="assets/css/pages/calculadora.css">
+  <link rel="stylesheet" href="assets/css/pages/full.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <span class="topo__marca">Casa Ameixa<small>dados fictícios</small></span>
+    <a class="topo__codigo" href="https://github.com/LuidyTeles/demos/tree/main/ferramentas">
+      <svg class="icone" aria-hidden="true"><use href="assets/icons.svg#codigo"></use></svg> Ver código
+    </a>
+  </header>
+
+  <div class="estrutura">
+    <nav class="menu" aria-label="Seções">
+      <ul>
+        <li><a href="#painel" data-tela="painel"><svg class="icone" aria-hidden="true"><use href="assets/icons.svg#painel"></use></svg>Visão geral</a></li>
+        <li><a href="#pedidos" data-tela="pedidos"><svg class="icone" aria-hidden="true"><use href="assets/icons.svg#pedidos"></use></svg>Pedidos</a></li>
+        <li><a href="#calculadora" data-tela="calculadora"><svg class="icone" aria-hidden="true"><use href="assets/icons.svg#calculadora"></use></svg>Calculadora</a></li>
+        <li><a href="#full" data-tela="full"><svg class="icone" aria-hidden="true"><use href="assets/icons.svg#full"></use></svg>Baixa Full</a></li>
+      </ul>
+    </nav>
+
+    <main class="conteudo" id="conteudo" tabindex="-1">
+      <p class="mudo">Carregando…</p>
+    </main>
+  </div>
+</body>
+</html>

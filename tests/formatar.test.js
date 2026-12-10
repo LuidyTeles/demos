@@ -26,3 +26,9 @@ test('lê número digitado com vírgula', () => {
   assert.ok(Number.isNaN(lerNumero('')));
   assert.ok(Number.isNaN(lerNumero('abc')));
 });
+
+test('taxa sem casa decimal sobrando', async () => {
+  const { taxa } = await import('../ferramentas/assets/js/core/formatar.js');
+  assert.equal(taxa(14), '14%');
+  assert.equal(taxa(4.5), '4,5%');
+});

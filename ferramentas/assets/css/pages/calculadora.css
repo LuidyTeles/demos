@@ -1,0 +1,5 @@
+.calc-campos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.calc-campos .campo--largo { grid-column: 1 / -1; }
+.preco-sugerido { font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; margin: 4px 0 12px; }
+.separador { border: 0; border-top: 1px solid var(--cor-borda); margin: 16px 0; }
+@media (max-width: 420px) { .calc-campos { grid-template-columns: 1fr; } }

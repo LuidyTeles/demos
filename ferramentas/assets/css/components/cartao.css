@@ -1,0 +1,22 @@
+.cartao {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: var(--espaco);
+}
+.cartao h2 { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+
+.aviso {
+  display: flex; gap: 8px; align-items: flex-start;
+  padding: 10px 12px;
+  border-radius: var(--raio);
+  background: var(--cor-destaque-suave);
+  font-size: 14px;
+}
+.aviso--alerta { background: var(--cor-alerta-suave); color: var(--cor-alerta); }
+.aviso .icone { margin-top: 2px; }
+
+.vazio { padding: 32px 16px; text-align: center; color: var(--cor-texto-2); }
+
+.cabecalho-secao { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.cabecalho-secao h2 { margin-bottom: 0; }

@@ -4,6 +4,10 @@ const decimal1 = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 1, maxi
 export const brl = n => moeda.format(n);
 export const pct = n => `${decimal1.format(n)}%`;
 
+// Para alíquotas e tarifas: "14%" ou "4,5%", sem casa decimal sobrando.
+const decimalLivre = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2 });
+export const taxa = n => `${decimalLivre.format(n)}%`;
+
 export function dataBR(iso) {
   const [a, m, d] = iso.split('-');
   return `${d}/${m}/${a}`;

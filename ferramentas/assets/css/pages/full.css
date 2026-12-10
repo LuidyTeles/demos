@@ -1,0 +1,8 @@
+.baixa-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.baixa-form .campo:first-child { flex: 1 1 260px; min-width: 0; }
+.baixa-form select { width: 100%; }
+.sku { white-space: nowrap; }
+.baixa-form .campo:nth-child(2) { width: 110px; }
+.saldo-baixo { color: var(--cor-alerta); font-weight: 500; }
+.retorno { min-height: 22px; font-size: 14px; }
+.historico { margin: 0; padding-left: 18px; font-size: 14px; color: var(--cor-texto-2); }

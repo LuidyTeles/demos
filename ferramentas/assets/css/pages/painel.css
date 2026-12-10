@@ -1,0 +1,11 @@
+.numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.numero { background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: 14px 16px; }
+.numero dt { font-size: 13px; color: var(--cor-texto-2); }
+.numero dd { margin: 2px 0 0; font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.numero p { font-size: 13px; color: var(--cor-texto-2); }
+
+.participacao { display: block; height: 6px; margin-top: 5px; border-radius: 3px; background: var(--cor-fundo); overflow: hidden; }
+.participacao span { display: block; height: 100%; background: var(--cor-destaque); }
+
+@media (max-width: 900px) { .numeros { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 420px) { .numero dd { font-size: 19px; } }

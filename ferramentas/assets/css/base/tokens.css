@@ -1,0 +1,17 @@
+:root {
+  --cor-fundo: #f7f7f5;
+  --cor-superficie: #ffffff;
+  --cor-texto: #1d1d1b;
+  --cor-texto-2: #5f5f5a;
+  --cor-borda: #e3e2dd;
+  --cor-destaque: #1f6f5c;
+  --cor-destaque-suave: #e6f0ed;
+  --cor-alerta: #9a5b13;
+  --cor-alerta-suave: #fbf1e4;
+  --cor-erro: #a3341f;
+  --cor-negativo: #a3341f;
+
+  --fonte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --raio: 6px;
+  --espaco: 16px;
+}
