@@ -1,0 +1,146 @@
+[
+  {
+    "sku": "CA-0101",
+    "nome": "Vaso cerâmica 20 cm",
+    "custo": 38,
+    "estoqueFull": 21
+  },
+  {
+    "sku": "CA-0102",
+    "nome": "Vaso cerâmica 32 cm",
+    "custo": 61,
+    "estoqueFull": 15
+  },
+  {
+    "sku": "CA-0103",
+    "nome": "Cachepô fibra natural",
+    "custo": 27,
+    "estoqueFull": 29
+  },
+  {
+    "sku": "CA-0104",
+    "nome": "Manta tricô cinza",
+    "custo": 72,
+    "estoqueFull": 27
+  },
+  {
+    "sku": "CA-0105",
+    "nome": "Manta tricô areia",
+    "custo": 72,
+    "estoqueFull": 9
+  },
+  {
+    "sku": "CA-0106",
+    "nome": "Almofada linho 45x45",
+    "custo": 34,
+    "estoqueFull": 11
+  },
+  {
+    "sku": "CA-0107",
+    "nome": "Capa de almofada veludo",
+    "custo": 19,
+    "estoqueFull": 30
+  },
+  {
+    "sku": "CA-0108",
+    "nome": "Luminária de mesa madeira",
+    "custo": null,
+    "estoqueFull": 35
+  },
+  {
+    "sku": "CA-0109",
+    "nome": "Cúpula linho",
+    "custo": 41,
+    "estoqueFull": 14
+  },
+  {
+    "sku": "CA-0110",
+    "nome": "Espelho redondo 60 cm",
+    "custo": 118,
+    "estoqueFull": 4
+  },
+  {
+    "sku": "CA-0111",
+    "nome": "Bandeja espelhada",
+    "custo": 45,
+    "estoqueFull": 5
+  },
+  {
+    "sku": "CA-0112",
+    "nome": "Porta-retrato 13x18",
+    "custo": 16,
+    "estoqueFull": 27
+  },
+  {
+    "sku": "CA-0113",
+    "nome": "Castiçal metal dourado",
+    "custo": 22,
+    "estoqueFull": 18
+  },
+  {
+    "sku": "CA-0114",
+    "nome": "Vela aromática 200 g",
+    "custo": 14,
+    "estoqueFull": 7
+  },
+  {
+    "sku": "CA-0115",
+    "nome": "Difusor de varetas",
+    "custo": 24,
+    "estoqueFull": 10
+  },
+  {
+    "sku": "CA-0116",
+    "nome": "Jogo americano rattan (4)",
+    "custo": 39,
+    "estoqueFull": 16
+  },
+  {
+    "sku": "CA-0117",
+    "nome": "Toalha de mesa 1,60 m",
+    "custo": 52,
+    "estoqueFull": 19
+  },
+  {
+    "sku": "CA-0118",
+    "nome": "Cesto organizador M",
+    "custo": 31,
+    "estoqueFull": 39
+  },
+  {
+    "sku": "CA-0119",
+    "nome": "Relógio de parede",
+    "custo": 58,
+    "estoqueFull": 25
+  },
+  {
+    "sku": "CA-0120",
+    "nome": "Quadro decorativo 40x60",
+    "custo": null,
+    "estoqueFull": 3
+  },
+  {
+    "sku": "CA-0121",
+    "nome": "Escultura cerâmica",
+    "custo": 66,
+    "estoqueFull": 11
+  },
+  {
+    "sku": "CA-0122",
+    "nome": "Tapete sisal 1,00x1,50",
+    "custo": 134,
+    "estoqueFull": 14
+  },
+  {
+    "sku": "CA-0123",
+    "nome": "Prateleira flutuante",
+    "custo": 43,
+    "estoqueFull": 34
+  },
+  {
+    "sku": "CA-0124",
+    "nome": "Kit potes vidro (3)",
+    "custo": 29,
+    "estoqueFull": 41
+  }
+]

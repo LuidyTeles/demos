@@ -1,0 +1,9 @@
+{
+  "name": "demos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "dados": "node scripts/gerar-dados.js"
+  }
+}

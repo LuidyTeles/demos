@@ -1,0 +1,2712 @@
+[
+  {
+    "id": "48218",
+    "data": "2026-11-30",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 74.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48235",
+    "data": "2026-11-30",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0106",
+        "qtd": 1,
+        "preco": 73.9
+      },
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 135.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48275",
+    "data": "2026-11-30",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 2,
+        "preco": 154.9
+      }
+    ],
+    "frete": 28.55,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48375",
+    "data": "2026-11-30",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0106",
+        "qtd": 1,
+        "preco": 89.9
+      }
+    ],
+    "frete": 18.26,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48422",
+    "data": "2026-11-30",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0114",
+        "qtd": 1,
+        "preco": 29.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48409",
+    "data": "2026-11-26",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 104.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48434",
+    "data": "2026-11-26",
+    "canal": "Marketplace A",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 1,
+        "preco": 53.9
+      }
+    ],
+    "frete": 10.49,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48362",
+    "data": "2026-11-25",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 231.9
+      }
+    ],
+    "frete": 27.34,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48291",
+    "data": "2026-11-24",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 90.9
+      }
+    ],
+    "frete": 16.88,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48368",
+    "data": "2026-11-24",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 239.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48304",
+    "data": "2026-11-23",
+    "canal": "Marketplace C",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 1,
+        "preco": 55.9
+      }
+    ],
+    "frete": 17.52,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48391",
+    "data": "2026-11-22",
+    "canal": "Marketplace B",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0111",
+        "qtd": 2,
+        "preco": 107.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48554",
+    "data": "2026-11-22",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 124.9
+      }
+    ],
+    "frete": 29.82,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48329",
+    "data": "2026-11-21",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 232.9
+      }
+    ],
+    "frete": 20.46,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48300",
+    "data": "2026-11-20",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 164.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48613",
+    "data": "2026-11-20",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 2,
+        "preco": 117.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48221",
+    "data": "2026-11-19",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 1,
+        "preco": 54.9
+      }
+    ],
+    "frete": 21.68,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48511",
+    "data": "2026-11-19",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 68.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48320",
+    "data": "2026-11-17",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 79.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48358",
+    "data": "2026-11-16",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 2,
+        "preco": 116.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48462",
+    "data": "2026-11-15",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0114",
+        "qtd": 2,
+        "preco": 28.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48483",
+    "data": "2026-11-15",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 164.9
+      }
+    ],
+    "frete": 13.08,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48504",
+    "data": "2026-11-13",
+    "canal": "Marketplace A",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0122",
+        "qtd": 1,
+        "preco": 351.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48605",
+    "data": "2026-11-13",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 69.9
+      },
+      {
+        "sku": "CA-0101",
+        "qtd": 1,
+        "preco": 88.9
+      }
+    ],
+    "frete": 15.84,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48269",
+    "data": "2026-11-12",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0116",
+        "qtd": 1,
+        "preco": 83.9
+      },
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 62.9
+      }
+    ],
+    "frete": 11.75,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48258",
+    "data": "2026-11-11",
+    "canal": "Marketplace B",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 192.9
+      }
+    ],
+    "frete": 11.41,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48630",
+    "data": "2026-11-11",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 69.9
+      }
+    ],
+    "frete": 11.79,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48212",
+    "data": "2026-11-09",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 42.9
+      }
+    ],
+    "frete": 15.63,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48656",
+    "data": "2026-11-09",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0114",
+        "qtd": 1,
+        "preco": 27.9
+      }
+    ],
+    "frete": 25.16,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48448",
+    "data": "2026-11-08",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0114",
+        "qtd": 1,
+        "preco": 37.9
+      }
+    ],
+    "frete": 25.01,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48576",
+    "data": "2026-11-08",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0112",
+        "qtd": 1,
+        "preco": 35.9
+      },
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 133.9
+      }
+    ],
+    "frete": 13.53,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48650",
+    "data": "2026-11-08",
+    "canal": "Loja própria",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0122",
+        "qtd": 2,
+        "preco": 299.9
+      }
+    ],
+    "frete": 29.38,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48465",
+    "data": "2026-11-07",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 110.9
+      }
+    ],
+    "frete": 17.41,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48653",
+    "data": "2026-11-06",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 137.9
+      }
+    ],
+    "frete": 15.35,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48365",
+    "data": "2026-11-05",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 2,
+        "preco": 97.9
+      }
+    ],
+    "frete": 15.15,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48378",
+    "data": "2026-11-05",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 45.9
+      }
+    ],
+    "frete": 14.97,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48516",
+    "data": "2026-11-05",
+    "canal": "Loja própria",
+    "status": "devolvido",
+    "itens": [
+      {
+        "sku": "CA-0111",
+        "qtd": 1,
+        "preco": 115.9
+      },
+      {
+        "sku": "CA-0103",
+        "qtd": 1,
+        "preco": 67.9
+      }
+    ],
+    "frete": 13.39,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48597",
+    "data": "2026-11-04",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 54.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48389",
+    "data": "2026-11-02",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 69.9
+      }
+    ],
+    "frete": 16.66,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48280",
+    "data": "2026-11-01",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 121.9
+      },
+      {
+        "sku": "CA-0101",
+        "qtd": 1,
+        "preco": 87.9
+      }
+    ],
+    "frete": 22.89,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48472",
+    "data": "2026-11-01",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 158.9
+      }
+    ],
+    "frete": 30.54,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48551",
+    "data": "2026-11-01",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0116",
+        "qtd": 1,
+        "preco": 92.9
+      }
+    ],
+    "frete": 20.27,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48586",
+    "data": "2026-11-01",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 49.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48556",
+    "data": "2026-10-31",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 132.9
+      }
+    ],
+    "frete": 13.77,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48349",
+    "data": "2026-10-29",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 144.9
+      }
+    ],
+    "frete": 24.33,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48642",
+    "data": "2026-10-29",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0104",
+        "qtd": 1,
+        "preco": 153.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48237",
+    "data": "2026-10-28",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 149.9
+      }
+    ],
+    "frete": 17.04,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48523",
+    "data": "2026-10-28",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0102",
+        "qtd": 1,
+        "preco": 161.9
+      }
+    ],
+    "frete": 27.96,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48343",
+    "data": "2026-10-27",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 2,
+        "preco": 63.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48454",
+    "data": "2026-10-27",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 88.9
+      }
+    ],
+    "frete": 12.93,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48562",
+    "data": "2026-10-27",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 1,
+        "preco": 60.9
+      }
+    ],
+    "frete": 20.51,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48428",
+    "data": "2026-10-26",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0103",
+        "qtd": 1,
+        "preco": 56.9
+      }
+    ],
+    "frete": 13.99,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48513",
+    "data": "2026-10-25",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0102",
+        "qtd": 1,
+        "preco": 148.9
+      }
+    ],
+    "frete": 12.59,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48225",
+    "data": "2026-10-24",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 112.9
+      }
+    ],
+    "frete": 28.47,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48246",
+    "data": "2026-10-23",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 94.9
+      },
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 135.9
+      }
+    ],
+    "frete": 25.43,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48560",
+    "data": "2026-10-23",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 106.9
+      }
+    ],
+    "frete": 10.94,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48498",
+    "data": "2026-10-22",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 57.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48230",
+    "data": "2026-10-21",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0122",
+        "qtd": 2,
+        "preco": 347.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48295",
+    "data": "2026-10-20",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 2,
+        "preco": 40.9
+      }
+    ],
+    "frete": 10.01,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48418",
+    "data": "2026-10-19",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 47.9
+      },
+      {
+        "sku": "CA-0122",
+        "qtd": 1,
+        "preco": 261.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48272",
+    "data": "2026-10-17",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 2,
+        "preco": 59.9
+      }
+    ],
+    "frete": 25.35,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48590",
+    "data": "2026-10-17",
+    "canal": "Marketplace B",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 68.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48231",
+    "data": "2026-10-14",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0101",
+        "qtd": 1,
+        "preco": 79.9
+      }
+    ],
+    "frete": 13.24,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48340",
+    "data": "2026-10-14",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 264.9
+      }
+    ],
+    "frete": 17.85,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48452",
+    "data": "2026-10-14",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0116",
+        "qtd": 1,
+        "preco": 77.9
+      }
+    ],
+    "frete": 21.63,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48478",
+    "data": "2026-10-14",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 106.9
+      }
+    ],
+    "frete": 14.29,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48446",
+    "data": "2026-10-13",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0106",
+        "qtd": 1,
+        "preco": 64.9
+      },
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 70.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48537",
+    "data": "2026-10-13",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0104",
+        "qtd": 1,
+        "preco": 162.9
+      },
+      {
+        "sku": "CA-0112",
+        "qtd": 1,
+        "preco": 41.9
+      }
+    ],
+    "frete": 24.99,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48579",
+    "data": "2026-10-13",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 83.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48628",
+    "data": "2026-10-13",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0112",
+        "qtd": 2,
+        "preco": 39.9
+      },
+      {
+        "sku": "CA-0117",
+        "qtd": 2,
+        "preco": 138.9
+      }
+    ],
+    "frete": 15.7,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48596",
+    "data": "2026-10-12",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 42.9
+      },
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 83.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48443",
+    "data": "2026-10-11",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0114",
+        "qtd": 1,
+        "preco": 31.9
+      }
+    ],
+    "frete": 28.37,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48415",
+    "data": "2026-10-10",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 82.9
+      }
+    ],
+    "frete": 15.85,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48458",
+    "data": "2026-10-10",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0102",
+        "qtd": 1,
+        "preco": 152.9
+      },
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 72.9
+      }
+    ],
+    "frete": 16.95,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48249",
+    "data": "2026-10-09",
+    "canal": "Marketplace A",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0103",
+        "qtd": 1,
+        "preco": 54.9
+      }
+    ],
+    "frete": 19.13,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48606",
+    "data": "2026-10-09",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 90.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48264",
+    "data": "2026-10-08",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0112",
+        "qtd": 1,
+        "preco": 37.9
+      }
+    ],
+    "frete": 18.71,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48530",
+    "data": "2026-10-08",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0118",
+        "qtd": 2,
+        "preco": 69.9
+      },
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 137.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48351",
+    "data": "2026-10-07",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 108.9
+      }
+    ],
+    "frete": 24.24,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48620",
+    "data": "2026-10-07",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 300.9
+      }
+    ],
+    "frete": 25.64,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48425",
+    "data": "2026-10-06",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 153.9
+      }
+    ],
+    "frete": 20.18,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48289",
+    "data": "2026-10-05",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 145.9
+      }
+    ],
+    "frete": 27.01,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48308",
+    "data": "2026-10-05",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 49.9
+      }
+    ],
+    "frete": 27.49,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48222",
+    "data": "2026-10-04",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 2,
+        "preco": 141.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48240",
+    "data": "2026-10-04",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 159.9
+      },
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 86.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48314",
+    "data": "2026-10-04",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0108",
+        "qtd": 1,
+        "preco": 193.9
+      }
+    ],
+    "frete": 25.54,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48381",
+    "data": "2026-10-04",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 141.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48592",
+    "data": "2026-10-04",
+    "canal": "Marketplace A",
+    "status": "devolvido",
+    "itens": [
+      {
+        "sku": "CA-0108",
+        "qtd": 2,
+        "preco": 183.9
+      }
+    ],
+    "frete": 11.99,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48284",
+    "data": "2026-10-03",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 2,
+        "preco": 76.9
+      }
+    ],
+    "frete": 30.5,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48262",
+    "data": "2026-09-29",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 116.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48480",
+    "data": "2026-09-29",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 2,
+        "preco": 93.9
+      },
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 63.9
+      }
+    ],
+    "frete": 22.46,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48533",
+    "data": "2026-09-29",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0106",
+        "qtd": 2,
+        "preco": 81.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48333",
+    "data": "2026-09-28",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 73.9
+      }
+    ],
+    "frete": 30.3,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48336",
+    "data": "2026-09-28",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 92.9
+      },
+      {
+        "sku": "CA-0103",
+        "qtd": 1,
+        "preco": 71.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48402",
+    "data": "2026-09-28",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0104",
+        "qtd": 1,
+        "preco": 160.9
+      }
+    ],
+    "frete": 26.35,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48495",
+    "data": "2026-09-28",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0104",
+        "qtd": 1,
+        "preco": 181.9
+      }
+    ],
+    "frete": 24.47,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48508",
+    "data": "2026-09-27",
+    "canal": "Marketplace A",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 92.9
+      }
+    ],
+    "frete": 27.43,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48397",
+    "data": "2026-09-26",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 138.9
+      },
+      {
+        "sku": "CA-0103",
+        "qtd": 1,
+        "preco": 59.9
+      }
+    ],
+    "frete": 11.03,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48565",
+    "data": "2026-09-26",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0122",
+        "qtd": 1,
+        "preco": 343.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48254",
+    "data": "2026-09-25",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 111.9
+      }
+    ],
+    "frete": 29.59,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48544",
+    "data": "2026-09-25",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 55.9
+      },
+      {
+        "sku": "CA-0106",
+        "qtd": 1,
+        "preco": 77.9
+      }
+    ],
+    "frete": 27.7,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48276",
+    "data": "2026-09-24",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 104.9
+      }
+    ],
+    "frete": 27.53,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48491",
+    "data": "2026-09-24",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0106",
+        "qtd": 1,
+        "preco": 65.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48474",
+    "data": "2026-09-23",
+    "canal": "Loja própria",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0103",
+        "qtd": 1,
+        "preco": 62.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48459",
+    "data": "2026-09-22",
+    "canal": "Loja própria",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 2,
+        "preco": 54.9
+      },
+      {
+        "sku": "CA-0124",
+        "qtd": 2,
+        "preco": 67.9
+      }
+    ],
+    "frete": 20.48,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48430",
+    "data": "2026-09-21",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 39.9
+      }
+    ],
+    "frete": 15.88,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48374",
+    "data": "2026-09-20",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 60.9
+      }
+    ],
+    "frete": 17.5,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48395",
+    "data": "2026-09-20",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0120",
+        "qtd": 1,
+        "preco": 130.9
+      }
+    ],
+    "frete": 15.6,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48439",
+    "data": "2026-09-20",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 226.9
+      },
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 278.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48645",
+    "data": "2026-09-20",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 116.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48354",
+    "data": "2026-09-19",
+    "canal": "Marketplace C",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0122",
+        "qtd": 1,
+        "preco": 295.9
+      }
+    ],
+    "frete": 15.99,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48548",
+    "data": "2026-09-19",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0111",
+        "qtd": 1,
+        "preco": 103.9
+      }
+    ],
+    "frete": 28.32,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48437",
+    "data": "2026-09-18",
+    "canal": "Marketplace A",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 140.9
+      }
+    ],
+    "frete": 20.44,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48299",
+    "data": "2026-09-17",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0111",
+        "qtd": 1,
+        "preco": 117.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48309",
+    "data": "2026-09-17",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0122",
+        "qtd": 1,
+        "preco": 291.9
+      },
+      {
+        "sku": "CA-0112",
+        "qtd": 1,
+        "preco": 30.9
+      }
+    ],
+    "frete": 24.99,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48494",
+    "data": "2026-09-17",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0112",
+        "qtd": 1,
+        "preco": 35.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48256",
+    "data": "2026-09-16",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 317.9
+      }
+    ],
+    "frete": 19.8,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48399",
+    "data": "2026-09-16",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 137.9
+      }
+    ],
+    "frete": 20.15,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48582",
+    "data": "2026-09-16",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 59.9
+      }
+    ],
+    "frete": 27.94,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48602",
+    "data": "2026-09-16",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 37.9
+      }
+    ],
+    "frete": 22.04,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48287",
+    "data": "2026-09-15",
+    "canal": "Marketplace A",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0106",
+        "qtd": 1,
+        "preco": 67.9
+      }
+    ],
+    "frete": 11.42,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48535",
+    "data": "2026-09-15",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 2,
+        "preco": 150.9
+      },
+      {
+        "sku": "CA-0114",
+        "qtd": 1,
+        "preco": 34.9
+      }
+    ],
+    "frete": 24.12,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48638",
+    "data": "2026-09-15",
+    "canal": "Loja própria",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0101",
+        "qtd": 1,
+        "preco": 92.9
+      }
+    ],
+    "frete": 26.48,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48542",
+    "data": "2026-09-14",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0108",
+        "qtd": 2,
+        "preco": 186.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48625",
+    "data": "2026-09-14",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0104",
+        "qtd": 2,
+        "preco": 167.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48243",
+    "data": "2026-09-13",
+    "canal": "Loja própria",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 57.9
+      },
+      {
+        "sku": "CA-0105",
+        "qtd": 2,
+        "preco": 154.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48370",
+    "data": "2026-09-13",
+    "canal": "Loja própria",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 113.9
+      },
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 154.9
+      }
+    ],
+    "frete": 16.3,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48659",
+    "data": "2026-09-13",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0113",
+        "qtd": 1,
+        "preco": 47.9
+      }
+    ],
+    "frete": 15.92,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48527",
+    "data": "2026-09-12",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0115",
+        "qtd": 1,
+        "preco": 53.9
+      }
+    ],
+    "frete": 29.39,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48323",
+    "data": "2026-09-11",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 83.9
+      },
+      {
+        "sku": "CA-0102",
+        "qtd": 1,
+        "preco": 124.9
+      }
+    ],
+    "frete": 10.92,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48488",
+    "data": "2026-09-09",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0121",
+        "qtd": 1,
+        "preco": 164.9
+      },
+      {
+        "sku": "CA-0109",
+        "qtd": 1,
+        "preco": 98.9
+      }
+    ],
+    "frete": 22.55,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48346",
+    "data": "2026-09-08",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0102",
+        "qtd": 1,
+        "preco": 136.9
+      },
+      {
+        "sku": "CA-0122",
+        "qtd": 1,
+        "preco": 267.9
+      }
+    ],
+    "frete": 17.98,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48572",
+    "data": "2026-09-08",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0101",
+        "qtd": 1,
+        "preco": 84.9
+      }
+    ],
+    "frete": 26.66,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48574",
+    "data": "2026-09-08",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 100.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48332",
+    "data": "2026-09-07",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 236.9
+      },
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 225.9
+      }
+    ],
+    "frete": 27.36,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48384",
+    "data": "2026-09-07",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0112",
+        "qtd": 1,
+        "preco": 40.9
+      },
+      {
+        "sku": "CA-0120",
+        "qtd": 1,
+        "preco": 130.9
+      }
+    ],
+    "frete": 14.3,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48520",
+    "data": "2026-09-07",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 48.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48623",
+    "data": "2026-09-07",
+    "canal": "Loja própria",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0118",
+        "qtd": 1,
+        "preco": 71.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 4.5,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48501",
+    "data": "2026-09-06",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 133.9
+      }
+    ],
+    "frete": 11.13,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48316",
+    "data": "2026-09-05",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 255.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48411",
+    "data": "2026-09-05",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 159.9
+      },
+      {
+        "sku": "CA-0120",
+        "qtd": 2,
+        "preco": 129.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48569",
+    "data": "2026-09-05",
+    "canal": "Marketplace B",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0117",
+        "qtd": 1,
+        "preco": 128.9
+      }
+    ],
+    "frete": 30.04,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48609",
+    "data": "2026-09-05",
+    "canal": "Marketplace B",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0107",
+        "qtd": 1,
+        "preco": 44.9
+      }
+    ],
+    "frete": 24.22,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48214",
+    "data": "2026-09-04",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 144.9
+      }
+    ],
+    "frete": 22.84,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48469",
+    "data": "2026-09-04",
+    "canal": "Marketplace B",
+    "status": "cancelado",
+    "itens": [
+      {
+        "sku": "CA-0110",
+        "qtd": 1,
+        "preco": 248.9
+      }
+    ],
+    "frete": 26.39,
+    "tarifaPct": 14,
+    "tarifaFixa": 4,
+    "impostoPct": 8
+  },
+  {
+    "id": "48326",
+    "data": "2026-09-03",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0119",
+        "qtd": 1,
+        "preco": 154.9
+      }
+    ],
+    "frete": 18.18,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48639",
+    "data": "2026-09-03",
+    "canal": "Marketplace D",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0104",
+        "qtd": 2,
+        "preco": 159.9
+      },
+      {
+        "sku": "CA-0108",
+        "qtd": 1,
+        "preco": 186.9
+      }
+    ],
+    "frete": 21.27,
+    "tarifaPct": 12,
+    "tarifaFixa": 3,
+    "impostoPct": 8
+  },
+  {
+    "id": "48407",
+    "data": "2026-09-01",
+    "canal": "Marketplace C",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0123",
+        "qtd": 1,
+        "preco": 84.9
+      }
+    ],
+    "frete": 20.69,
+    "tarifaPct": 18,
+    "tarifaFixa": 0,
+    "impostoPct": 8
+  },
+  {
+    "id": "48617",
+    "data": "2026-09-01",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0124",
+        "qtd": 1,
+        "preco": 56.9
+      }
+    ],
+    "frete": 23.41,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  },
+  {
+    "id": "48635",
+    "data": "2026-09-01",
+    "canal": "Marketplace A",
+    "status": "pago",
+    "itens": [
+      {
+        "sku": "CA-0105",
+        "qtd": 1,
+        "preco": 146.9
+      }
+    ],
+    "frete": 0,
+    "tarifaPct": 16,
+    "tarifaFixa": 6,
+    "impostoPct": 8
+  }
+]
