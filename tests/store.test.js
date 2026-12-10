@@ -50,3 +50,18 @@ test('restaurar apaga o salvo', () => {
   assert.deepEqual(s.restaurar(), padrao);
   assert.equal(m.dados[CHAVE], undefined);
 });
+
+test('linhas inválidas ou SKU que não existe mais voltam ao padrão', () => {
+  for (const salvo of ['[null]', '[1]', '[{"sku":"A","estoqueFull":"x"}]']) {
+    assert.deepEqual(criarStore(memoria({ [CHAVE]: salvo }), padrao).ler(), padrao, salvo);
+  }
+});
+
+test('mescla o saldo salvo com os dados atuais pelo SKU', () => {
+  const atual = [{ sku: 'A', nome: 'Vaso novo', estoqueFull: 5 }, { sku: 'B', nome: 'Cesto', estoqueFull: 7 }];
+  const salvo = JSON.stringify([{ sku: 'A', nome: 'Vaso velho', estoqueFull: 2 }, { sku: 'Z', nome: 'Sumiu', estoqueFull: 1 }]);
+  assert.deepEqual(criarStore(memoria({ [CHAVE]: salvo }), atual).ler(), [
+    { sku: 'A', nome: 'Vaso novo', estoqueFull: 2 },
+    { sku: 'B', nome: 'Cesto', estoqueFull: 7 },
+  ]);
+});

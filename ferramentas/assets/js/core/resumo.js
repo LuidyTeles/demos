@@ -10,10 +10,11 @@ export function resumir(pedidos, produtosPorSku, { de, ate, canal = 'todos' }) {
 
   const canais = new Map();
   let faturamento = 0, margem = 0, receitaComCusto = 0;
-  let pedidosValidos = 0, cancelados = 0, semCusto = 0;
+  let pedidosValidos = 0, cancelados = 0, devolvidos = 0, semCusto = 0;
 
   for (const p of noFiltro) {
     if (p.status === 'cancelado') { cancelados++; continue; }
+    if (p.status === 'devolvido') { devolvidos++; continue; }
     if (p.status !== 'pago') continue;
 
     const c = canais.get(p.canal) ?? { canal: p.canal, faturamento: 0, pedidos: 0, margem: 0, receitaComCusto: 0 };
@@ -46,13 +47,15 @@ export function resumir(pedidos, produtosPorSku, { de, ate, canal = 'todos' }) {
 
   return {
     faturamento,
-    margem,
-    margemPct: receitaComCusto > 0 ? (margem / receitaComCusto) * 100 : 0,
+    // null quando não há base para calcular: a tela mostra "—" em vez de R$ 0,00
+    margem: receitaComCusto > 0 ? margem : null,
+    margemPct: receitaComCusto > 0 ? (margem / receitaComCusto) * 100 : null,
     pedidosValidos,
     cancelados,
-    ticketMedio: pedidosValidos > 0 ? faturamento / pedidosValidos : 0,
+    devolvidos,
+    ticketMedio: pedidosValidos > 0 ? faturamento / pedidosValidos : null,
     porCanal,
     semCusto,
-    vazio: pedidosValidos === 0 && cancelados === 0,
+    vazio: pedidosValidos + cancelados + devolvidos === 0,
   };
 }

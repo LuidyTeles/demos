@@ -1,4 +1,5 @@
 import { criarStore } from './core/store.js';
+import { lerRota } from './core/rota.js';
 import * as painel from './modules/painel.js';
 import * as pedidos from './modules/pedidos.js';
 import * as pedido from './modules/pedido.js';
@@ -47,8 +48,8 @@ async function iniciar() {
   };
 
   function abrir() {
-    const [rota, parametro] = decodeURIComponent(location.hash.slice(1)).split('/');
-    const nome = telas[rota] ? rota : 'painel';
+    const { tela, parametro } = lerRota(location.hash);
+    const nome = telas[tela] ? tela : 'painel';
 
     document.querySelectorAll('.menu a').forEach(a => {
       a.toggleAttribute('aria-current', a.dataset.tela === (menuAtivo[nome] ?? nome));

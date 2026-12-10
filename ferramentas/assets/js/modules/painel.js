@@ -4,6 +4,8 @@ import { esc, icone } from './ui.js';
 
 let filtro = null;
 
+const plural = (n, palavra) => `${n} ${palavra}${n === 1 ? '' : 's'}`;
+
 export function render(el, ctx) {
   filtro ??= { ...ctx.periodo, canal: 'todos' };
 
@@ -60,9 +62,11 @@ function desenharResultado(alvo, ctx) {
   alvo.innerHTML = `
     <dl class="numeros">
       <div class="numero"><dt>Faturamento</dt><dd>${brl(r.faturamento)}</dd><p>pedidos pagos</p></div>
-      <div class="numero"><dt>Margem de contribuição</dt><dd>${brl(r.margem)}</dd><p>${pct(r.margemPct)} sobre as vendas</p></div>
-      <div class="numero"><dt>Pedidos pagos</dt><dd>${r.pedidosValidos}</dd><p>${r.cancelados} cancelado${r.cancelados === 1 ? '' : 's'}</p></div>
-      <div class="numero"><dt>Ticket médio</dt><dd>${brl(r.ticketMedio)}</dd><p>por pedido pago</p></div>
+      <div class="numero"><dt>Margem de contribuição</dt>
+        <dd>${r.margem == null ? '—' : brl(r.margem)}</dd>
+        <p>${r.margem == null ? 'sem pedido pago com custo' : `${pct(r.margemPct)} sobre ${r.semCusto ? 'vendas com custo' : 'as vendas'}`}</p></div>
+      <div class="numero"><dt>Pedidos pagos</dt><dd>${r.pedidosValidos}</dd><p>${plural(r.cancelados, 'cancelado')}${r.devolvidos ? ` · ${plural(r.devolvidos, 'devolvido')}` : ''}</p></div>
+      <div class="numero"><dt>Ticket médio</dt><dd>${r.ticketMedio == null ? '—' : brl(r.ticketMedio)}</dd><p>por pedido pago</p></div>
     </dl>
 
     ${r.semCusto > 0 ? `

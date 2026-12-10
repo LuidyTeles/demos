@@ -28,7 +28,7 @@ test('cancelados e sem custo ficam fora da margem', () => {
 test('período sem pedidos não gera NaN', () => {
   const r = resumir(pedidos, produtos, { de: '2026-12-01', ate: '2026-12-31' });
   assert.equal(r.vazio, true);
-  assert.equal(r.ticketMedio, 0);
+  assert.equal(r.ticketMedio, null);
   for (const [k, v] of Object.entries(r)) {
     if (typeof v === 'number') assert.ok(!Number.isNaN(v), k);
   }
@@ -46,4 +46,24 @@ test('margem% do canal só conta pedidos com custo', () => {
   assert.equal(a.margemPct, 25.5);
   const loja = r.porCanal.find(c => c.canal === 'Loja própria');
   assert.equal(loja.margemPct, null);
+});
+
+test('sem nenhum pedido com custo a margem fica nula, não zero', () => {
+  const r = resumir([pedidos[2]], produtos, periodo);
+  assert.equal(r.margem, null);
+  assert.equal(r.margemPct, null);
+});
+
+test('só cancelados: ticket nulo', () => {
+  const r = resumir([pedidos[1]], produtos, periodo);
+  assert.equal(r.vazio, false);
+  assert.equal(r.ticketMedio, null);
+});
+
+test('devolvidos são contados e um período só com devolução não é vazio', () => {
+  const devolvido = { ...pedidos[0], id: '9', status: 'devolvido' };
+  const r = resumir([devolvido], produtos, periodo);
+  assert.equal(r.devolvidos, 1);
+  assert.equal(r.vazio, false);
+  assert.equal(r.faturamento, 0);
 });
